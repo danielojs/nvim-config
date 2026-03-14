@@ -1,0 +1,11 @@
+-- Options are automatically loaded before lazy.nvim startup
+-- Default options that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/options.lua
+-- Add any additional options here
+------@diagnostic disable: undefined-global
+---vim.o.shell = "zsh"
+---
+---vim.o.clipboard = "unnamedplus"
+---
+
+-- vim.opt.winblend = 10
+-- vim.opt.pumblend = 10
